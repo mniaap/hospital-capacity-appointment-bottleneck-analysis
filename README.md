@@ -32,7 +32,7 @@ Python 3.11–3.13 is recommended. Python 3.14 may be ahead of supported version
 ```bash
 python -m venv .venv
 source .venv/bin/activate  # Windows: .venv\\Scripts\\activate
-pip install -r requirements.txt
+pip install -r requirements-spark.txt
 python -m scripts.generate_data
 python -m scripts.run_etl
 streamlit run app.py
