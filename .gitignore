@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+*.db
+*.sqlite
+*.sqlite3
+.spark-warehouse/
+data/raw/*.csv
+data/processed/*
+data/reports/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/reports/.gitkeep
+.DS_Store
+data/synthetic/*
+
+# Local validation and document-rendering artifacts
+.careflow_*/
+.streamlit/secrets.toml
+.coverage
+htmlcov/
